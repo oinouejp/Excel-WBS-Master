@@ -1,5 +1,5 @@
 # Excel WBS Master Free
-Free Excel-based WBS and Gantt Chart Tool for Project Management
+Free Excel-based WBS and Gantt Chart tool for project management. Supports task dependencies, EVM analysis and 10 languages.
 
 # 1. Introduction
 
