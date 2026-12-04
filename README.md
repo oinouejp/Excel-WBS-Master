@@ -50,7 +50,7 @@ Since the Gantt chart is drawn using cell formatting, you can freely enter comme
 
 - Standard Excel Operations:
 No special interface is required; task information can be entered using standard Excel operations. 
-<img width="1858" height="1489" alt="image" src="https://github.com/user-attachments/assets/2aba93b1-6a6a-4e5d-bf48-6d007040423e" />
+<img width="1891" height="1525" alt="image" src="https://github.com/user-attachments/assets/5dbb9979-efaa-4237-9f98-6bc43733b58a" />
 
 - Task Dependencies: 
 Task relationships can be visualized using arrows within the Gantt chart. 
