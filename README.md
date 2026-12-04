@@ -122,7 +122,7 @@ Sample input files are also provided. Please refer to them as needed.
 
 # 12. Contact Information
 
-If you encounter program defects, requests, or other issues, feel free to contact the following email address.
+If you encounter new ideas, program defects, requests, or other issues, feel free to contact the following email address.
 I will respond within reasonable limits.
 
 Email: oinouejp@gmail.com
