@@ -61,7 +61,7 @@ Borders in the task information area are automatically drawn based on data in th
 <img width="641" height="186" alt="image" src="https://github.com/user-attachments/assets/e8b920ff-a878-42a5-af95-28c74cefa5cf" />
 
 - **Long-term Perspectives:**
-Multiple Gantt chart display functions are available to help grasp project status from a long-term perspective, such as monthly views.
+Multiple Gantt chart display function is available to help grasp project status from a long-term perspective, such as monthly views.
 
 <img width="830" height="291" alt="image" src="https://github.com/user-attachments/assets/22cdb99d-baf9-4800-98d8-499b7c2c6a3a" />
 
