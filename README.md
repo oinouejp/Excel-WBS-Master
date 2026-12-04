@@ -42,10 +42,13 @@ To address these issues, I wanted to create a roadmap that would allow all team 
 - At-a-glance Status:
 Plans and actual progress are clearly visible. By entering progress as it happens, the latest status is displayed in an easy-to-understand format. 
 
-- Automatic Gantt Chart
+- Automatic Gantt Chart:
 Simply enter dates to display planned and actual schedules as a Gantt chart on the same row. 
 
+- Flexible Comments:
+Since the Gantt chart is drawn using cell formatting, you can freely enter comments or other data into the cells within the chart. 
 <img width="1858" height="1489" alt="image" src="https://github.com/user-attachments/assets/2aba93b1-6a6a-4e5d-bf48-6d007040423e" />
+
 
 - Task Dependencies
 Task relationships can be visualized using arrows within the Gantt chart. 
@@ -55,8 +58,6 @@ Task relationships can be visualized using arrows within the Gantt chart.
 Borders in the task information area are automatically drawn based on data in the preceding and succeeding rows. 
 <img width="641" height="186" alt="image" src="https://github.com/user-attachments/assets/e8b920ff-a878-42a5-af95-28c74cefa5cf" />
 
-Flexible Comments:
-Since the Gantt chart is drawn using cell formatting, you can freely enter comments or other data into the cells within the chart. 
 
 Long-term Perspectives:
 Multiple Gantt chart display functions are available to help grasp project status from a long-term perspective, such as monthly views. 
