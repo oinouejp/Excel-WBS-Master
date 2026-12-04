@@ -35,7 +35,8 @@ For example:
 Many of these issues may sound familiar.
 
 As a result, it is not uncommon for the WBS to become something that only the PM (Project Manager) or PL (Project Leader) spends time updating on a daily basis, without effectively serving as a tool for sharing project status with team members. In some cases, the WBS remains mostly unchanged from the initial project planning phase, while progress management is handled separately through other means.
-To address these issues, I wanted to create a roadmap that would allow all team members to easily understand both the planned schedule and the latest project status, while also enabling updates to be made with minimal effort. Since there was also a need to operate a WBS and Gantt chart without introducing dedicated software and/or server settings, I decided to create one using Excel.
+
+To enable each project member to visualize the latest progress on a daily basis with minimal effort, and to use the WBS as a roadmap for sharing schedules, progress, and issues across the entire team, I created this tool in Excel without introducing dedicated software or server setup.
 
 # 4. Features
    
