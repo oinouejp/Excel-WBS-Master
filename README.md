@@ -50,7 +50,9 @@ Since the Gantt chart is drawn using cell formatting, you can freely enter comme
 <img width="1858" height="1489" alt="image" src="https://github.com/user-attachments/assets/2aba93b1-6a6a-4e5d-bf48-6d007040423e" />
 
 
-- Task Dependencies
+
+
+- Task Dependencies: 
 Task relationships can be visualized using arrows within the Gantt chart. 
 <img width="627" height="190" alt="image" src="https://github.com/user-attachments/assets/7670a255-5860-4bb9-95d1-694a00bf4362" />
 
