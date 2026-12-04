@@ -44,31 +44,35 @@ Plans and actual progress are clearly visible. By entering progress as it happen
 
 Automatic Gantt Chart:
 Simply enter dates to display planned and actual schedules as a Gantt chart on the same row. 
+
 <img width="1858" height="1489" alt="image" src="https://github.com/user-attachments/assets/2aba93b1-6a6a-4e5d-bf48-6d007040423e" />
 
 Task Dependencies:
 Task relationships can be visualized using arrows within the Gantt chart. 
+<img width="627" height="190" alt="image" src="https://github.com/user-attachments/assets/7670a255-5860-4bb9-95d1-694a00bf4362" />
 
 Auto-Drawing Borders:
 Borders in the task information area are automatically drawn based on data in the preceding and succeeding rows. 
+<img width="641" height="186" alt="image" src="https://github.com/user-attachments/assets/e8b920ff-a878-42a5-af95-28c74cefa5cf" />
 
 Flexible Comments:
 Since the Gantt chart is drawn using cell formatting, you can freely enter comments or other data into the cells within the chart. 
 
 Long-term Perspectives:
 Multiple Gantt chart display functions are available to help grasp project status from a long-term perspective, such as monthly views. 
+<img width="830" height="291" alt="image" src="https://github.com/user-attachments/assets/22cdb99d-baf9-4800-98d8-499b7c2c6a3a" />
 
 EVM Charts:
 Capability to generate EVM (Earned Value Management) charts and graphs. 
+<img width="1543" height="1333" alt="image" src="https://github.com/user-attachments/assets/83d7e6e1-93f0-4c60-ac85-e42ff43d7260" />
 
 Standard Excel Operations:
 No special interface is required; task information can be entered using standard Excel operations. 
 
 Multi-language Support:
 The display language supports 10 languages, including Japanese and English. The calendar and day/month displays in the Gantt chart support even more languages. 
-
-Instant Language Switching:
 When the language is changed, the screen display updates instantly while preserving all input data.
+<img width="534" height="336" alt="image" src="https://github.com/user-attachments/assets/9f84e078-faf0-4dad-95df-366a162719dc" />
 
 # 5. Operating Environment
    
