@@ -39,10 +39,10 @@ To address these issues, I wanted to create a roadmap that would allow all team 
 
 # 4. Features
    
-At-a-glance Status:
+- At-a-glance Status:
 Plans and actual progress are clearly visible. By entering progress as it happens, the latest status is displayed in an easy-to-understand format. 
 
-Automatic Gantt Chart:
+- Automatic Gantt Chart:
 Simply enter dates to display planned and actual schedules as a Gantt chart on the same row. 
 
 <img width="1858" height="1489" alt="image" src="https://github.com/user-attachments/assets/2aba93b1-6a6a-4e5d-bf48-6d007040423e" />
