@@ -4,7 +4,8 @@ Free Excel-based WBS and Gantt Chart tool with task dependencies, EVM analysis a
 # 1. Introduction
 
 Thank you very much for finding Excel WBS Master.
-This program is a tool designed to manage schedules for various projects using Microsoft Excel.
+This freeware is a generalized version of the WBS and Gantt chart Excel workbook that I have refined and used in real-world projects over the years.
+ I hope it will be useful for a wide range of applications, including IT projects, event planning, and process management.
 
 The following functions are mainly provided:
 - Automatic generation of Gantt chart
