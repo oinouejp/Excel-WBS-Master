@@ -20,7 +20,7 @@ You may use this software free of charge.
 
 # 3. Why Excel WBS Master?
 
-There are many tools available for creating WBSs (Work Breakdown Structures) and Gantt charts, ranging from free software to commercial products. These tools come in various forms, including dedicated applications and Excel-based templates. Many companies also create and use their own standardized templates, such as Excel files, as an internal standard.
+There are many tools available for creating WBS (Work Breakdown Structures) and Gantt charts, ranging from free software to commercial products. These tools come in various forms, including dedicated applications and Excel-based templates. Many companies also create and use their own standardized templates, such as Excel files, as an internal standard.
 In addition, many projects make use of project management software such as Redmine. When used in practice, these tools are designed to facilitate communication among team members through tickets, maintain records of discussions, and help track project progress.
 
 However, after actually using them, each solution tends to have its own challenges, and to be honest, none of them feels completely satisfactory.
