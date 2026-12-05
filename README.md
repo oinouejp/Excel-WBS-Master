@@ -3,6 +3,9 @@ Free Excel-based WBS and Gantt Chart tool with task dependencies, EVM analysis a
 
 # 1. Introduction
 
+日本語のサイトはこちら
+https://qiita.com/oinouejp/items/270c147cbdf266c35f47
+
 Thank you very much for finding Excel WBS Master.
 This freeware is a generalized version of the WBS and Gantt chart Excel workbook that I have refined and used in real-world projects over the years.
  I hope it will be useful for a wide range of applications, including IT projects, event planning, and process management.
